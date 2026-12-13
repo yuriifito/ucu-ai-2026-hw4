@@ -1,0 +1,1 @@
+{"pip": "vllm peft", "experiments": [{"name": "gemma-sft-cot", "model": "gemma", "lora": "input:sft-gemma-cot/adapter", "strategy": "cot", "split": "val", "max_tokens": 640, "engine": "hf", "hf_bs": 32}], "post": "pip uninstall -y -q torchao"}

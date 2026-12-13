@@ -1,0 +1,45 @@
+{
+ "experiments": [
+  {
+   "name": "mamay-direct",
+   "strategy": "direct",
+   "max_tokens": 48,
+   "model": "mamay",
+   "engine": "hf",
+   "hf_bs": 32
+  },
+  {
+   "name": "mamay-cot",
+   "strategy": "cot",
+   "max_tokens": 640,
+   "model": "mamay",
+   "engine": "hf",
+   "hf_bs": 32
+  },
+  {
+   "name": "mamay-pot",
+   "strategy": "pot",
+   "max_tokens": 512,
+   "model": "mamay",
+   "engine": "hf",
+   "hf_bs": 32
+  },
+  {
+   "name": "mamay-cot-fs3",
+   "strategy": "cot",
+   "k": 3,
+   "max_tokens": 640,
+   "model": "mamay",
+   "engine": "hf",
+   "hf_bs": 32
+  },
+  {
+   "name": "mamay-plan",
+   "strategy": "plan",
+   "max_tokens": 768,
+   "model": "mamay",
+   "engine": "hf",
+   "hf_bs": 32
+  }
+ ]
+}

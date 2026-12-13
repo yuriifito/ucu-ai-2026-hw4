@@ -1,0 +1,5 @@
+{"limit": 2, "experiments": [
+ {"name": "smoke-gemma-cot", "model": "gemma", "strategy": "cot", "split": "both"},
+ {"name": "smoke-gemma-pot", "model": "gemma", "strategy": "pot", "split": "val"},
+ {"name": "smoke-mamay-cot", "model": "mamay", "strategy": "cot", "split": "val"}
+]}

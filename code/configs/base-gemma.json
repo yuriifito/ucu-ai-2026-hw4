@@ -1,0 +1,45 @@
+{
+ "experiments": [
+  {
+   "name": "gemma-direct",
+   "strategy": "direct",
+   "max_tokens": 48,
+   "model": "gemma",
+   "engine": "hf",
+   "hf_bs": 32
+  },
+  {
+   "name": "gemma-cot",
+   "strategy": "cot",
+   "max_tokens": 640,
+   "model": "gemma",
+   "engine": "hf",
+   "hf_bs": 32
+  },
+  {
+   "name": "gemma-pot",
+   "strategy": "pot",
+   "max_tokens": 512,
+   "model": "gemma",
+   "engine": "hf",
+   "hf_bs": 32
+  },
+  {
+   "name": "gemma-cot-fs3",
+   "strategy": "cot",
+   "k": 3,
+   "max_tokens": 640,
+   "model": "gemma",
+   "engine": "hf",
+   "hf_bs": 32
+  },
+  {
+   "name": "gemma-plan",
+   "strategy": "plan",
+   "max_tokens": 768,
+   "model": "gemma",
+   "engine": "hf",
+   "hf_bs": 32
+  }
+ ]
+}

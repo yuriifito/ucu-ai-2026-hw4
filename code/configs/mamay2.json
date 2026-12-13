@@ -1,0 +1,6 @@
+{"experiments": [
+ {"name": "mamay-pot2", "model": "mamay", "strategy": "pot2", "split": "val", "max_tokens": 512, "engine": "hf", "hf_bs": 32},
+ {"name": "mamay-pot2-sc5", "model": "mamay", "strategy": "pot2", "split": "val", "n": 5, "temperature": 0.7, "max_tokens": 512, "engine": "hf", "hf_bs": 12},
+ {"name": "mamay-pot2-pool", "model": "mamay", "strategy": "pot2", "split": "pool", "max_tokens": 512, "engine": "hf", "hf_bs": 32},
+ {"name": "mamay-cot-pool", "model": "mamay", "strategy": "cot", "split": "pool", "max_tokens": 640, "engine": "hf", "hf_bs": 32}
+]}

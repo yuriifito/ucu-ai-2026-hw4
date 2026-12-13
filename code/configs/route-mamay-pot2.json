@@ -1,0 +1,2 @@
+{"skills": ["AVG", "D-SUB", "G-VOL", "N-DIV-MULTI", "N-GCD", "N-LCM"],
+ "experiments": [{"name": "mamay-pot2-route", "model": "mamay", "strategy": "pot2", "split": "both", "max_tokens": 512, "engine": "hf", "hf_bs": 32}]}

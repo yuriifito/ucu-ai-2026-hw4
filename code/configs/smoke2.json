@@ -1,0 +1,6 @@
+{"limit": 2, "experiments": [
+ {"name": "smoke-gemma-fp32-cot", "model": "gemma", "strategy": "cot", "split": "both"},
+ {"name": "smoke-gemma-fp32-pot", "model": "gemma", "strategy": "pot", "split": "val"},
+ {"name": "smoke-gemma-fp16-cot", "model": "gemma", "strategy": "cot", "split": "val", "dtype": "float16"},
+ {"name": "smoke-qwen8-cot", "model": "qwen3-8b", "strategy": "cot", "split": "val", "thinking": false}
+]}

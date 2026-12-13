@@ -1,0 +1,9 @@
+.venv/
+data/
+runs/
+__pycache__/
+*.pyc
+code/kaggle/pushed/
+code/configs/*.pairs.jsonl
+code/hf/*/*
+!code/hf/*/README.md

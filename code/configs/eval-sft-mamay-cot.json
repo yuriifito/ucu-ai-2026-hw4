@@ -1,0 +1,16 @@
+{
+ "pip": "vllm peft",
+ "experiments": [
+  {
+   "name": "mamay-sft-cot",
+   "model": "mamay",
+   "lora": "input:sft-mamay-cot/adapter",
+   "strategy": "cot",
+   "split": "both",
+   "max_tokens": 640,
+   "engine": "hf",
+   "hf_bs": 32
+  }
+ ],
+ "post": "pip uninstall -y -q torchao"
+}
